@@ -23,10 +23,17 @@ Aqui está o índice do meu progresso. Clique na pasta para ver o código e o RE
 <tbody>
 <!-- MÓDULO 01 -->
 <tr>
-<td align="center"><b><a href="./01-fundamentos">01. Fundamentos</a></b></td>
-<td >Tipos Primitivos, Estruturas de Decisão (if/switch), Laços (while/for),<br> Arrays Multidimensionais, break/continue</td>
-<td><kbd>🎲 dnd-status-roller</kbd></td>
-<td>🚧</td>
+<td align="center"><b><a href="./01-fundamentos/dnd-status-roller">01. Fundamentos</a></b></td>
+<td >Tipos Primitivos, Estruturas de Decisão (if/switch), Laços (while/for), Arrays Multidimensionais, break/continue</td>
+<td align="center"><kbd>🎲 dnd-status-roller</kbd></td>
+<td align="center">✅</td>
+</tr>
+<!-- MÓDULO 02 -->
+<tr>
+<td align="center"><b>02. Orientação a Objetos</b></td>
+<td>Classes e Métodos, Passagem de Parâmetros, Modificadores de Acesso, static, Construtores, Blocos de Inicialização, Associação</td>
+<td align="center">-</td>
+<td align="center">⏳</td>
 </tr>
 </tbody>
 </table>
