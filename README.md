@@ -23,16 +23,23 @@ Aqui está o índice do meu progresso. Clique na pasta para ver o código e o RE
 <tbody>
 <!-- MÓDULO 01 -->
 <tr>
-<td align="center"><b><a href="./01-fundamentos/dnd-status-roller">01. Fundamentos</a></b></td>
+<td align="center"><b><a href="./01-fundamentos">01. Fundamentos</a></b></td>
 <td >Tipos Primitivos, Estruturas de Decisão (if/switch), Laços (while/for), Arrays Multidimensionais, break/continue</td>
 <td align="center"><kbd>🎲 dnd-status-roller</kbd></td>
 <td align="center">✅</td>
 </tr>
 <!-- MÓDULO 02 -->
 <tr>
-<td align="center"><b>02. Orientação a Objetos</b></td>
+<td align="center"><b><a href="./02-poo">02. Orientação a Objetos</b></td>
 <td>Classes e Métodos, Passagem de Parâmetros, Modificadores de Acesso, static, Construtores, Blocos de Inicialização, Associação</td>
-<td align="center">-</td>
+<td align="center"><kbd>🏙️ Simulador de Vida CLI</kbd></td>
+<td align="center">✅</td>
+</tr>
+<!-- MÓDULO 03 -->
+<tr>
+<td align="center"><b><!-- <a href=""> -->03. poo-avancado</b></td>
+<td>Herança e Sobrescrita, Modificador final, Enumeração, Classes abstratas, Interfaces, Polimorfismo</td>
+<td align="center"><kbt>-</kbt></td>
 <td align="center">⏳</td>
 </tr>
 </tbody>
